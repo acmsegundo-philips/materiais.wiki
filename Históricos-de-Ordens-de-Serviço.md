@@ -57,48 +57,49 @@ _PL-SQL Objects_\
 
 ### Template preenchido
 
-_Olá, Jerusa!_
+Olá, Jerusa!
 
-_Agora a mensagem de erro não está aparecendo e tela de leitura dos cartões é  exibida de acordo com o solicitado._
+Agora a mensagem de erro não está aparecendo e tela de leitura dos cartões é  exibida de acordo com o solicitado.
 
 **Defect**\
-Type: _Falha de Programação_\
-Language: _JavaScript_\
-Solution: _Tratamento de um erro na function MinhaClasse.minhaFunction que gerava uma exceção e impedia a abertura da tela_\
-Responsible: _Amanda Segundo_\
-Date: _01/jan/2020_\
-Commit: _https://github.com/philips-emr/tasy/commit/806iuofddsselk557791e0b065d099_\
-Evidence: _\\\whebs05.whebdc.com.br\ordem_servico\OS_evidence.png_\\
+Type: Falha de Programação\
+Language: JavaScript\
+Solution: Tratamento de um erro na function MinhaClasse.minhaFunction que gerava uma exceção e impedia a abertura da tela\
+Responsible: Amanda Segundo\
+Date: 01/jan/2020\
+Commit: https://github.com/philips-emr/tasy/commit/806iuofddsselk557791e0b065d099 \
+Evidence: \\\whebs05.whebdc.com.br\ordem_servico\OS_evidence.png
 
-**Test Cases**\
-- _Abrir a função Master Person Index_
-- _Selecionar uma Pessoa_
-- _Ir na tab Records > Insurance Holder_
-- _Clicar em Read the Card_
+**Test Cases**
+- Abrir a função Master Person Index
+- Selecionar uma Pessoa
+- Ir na tab Records > Insurance Holder
+- Clicar em Read the Card
 
 **Videos**\
-Before: _\\\whebs05.whebdc.com.br\ordem_servico\OS_antes.exe_\
-After: _\\\whebs05.whebdc.com.br\ordem_servico\OS_depois.exe_
+Before: \\\whebs05.whebdc.com.br\ordem_servico\OS_antes.exe\
+After: \\\whebs05.whebdc.com.br\ordem_servico\OS_depois.exe
 
 **Commits**\
 _Front-end_\
-  Dev: _https://github.com/philips-emr/tasy/pull/333333_\
-  1776: _https://github.com/philips-emr/tasy/pull/333333_\
-  1775: _https://github.com/philips-emr/tasy/pull/333333_\
-  1774: _https://github.com/philips-emr/tasy/pull/333333_
+  Dev: https://github.com/philips-emr/tasy/pull/333333\
+  1776: https://github.com/philips-emr/tasy/pull/333333\
+  1775: https://github.com/philips-emr/tasy/pull/333333\
+  1774: https://github.com/philips-emr/tasy/pull/333333
 
 _Back-end\
-  Dev: _https://github.com/philips-emr/tasy/pull/333333_\
-  1776: _https://github.com/philips-emr/tasy/pull/333333_\
-  1775: _https://github.com/philips-emr/tasy/pull/333333_\
-  1774: _https://github.com/philips-emr/tasy/pull/333333_
+  Dev: https://github.com/philips-emr/tasy/pull/333333\
+  1776: https://github.com/philips-emr/tasy/pull/333333\
+  1775: https://github.com/philips-emr/tasy/pull/333333\
+  1774: https://github.com/philips-emr/tasy/pull/333333
 
 _PL-SQL Objects_\
-  Dev: _https://github.com/philips-emr/tasy/pull/333333_\
-  1776: _https://github.com/philips-emr/tasy/pull/333333_\
-  1775: _https://github.com/philips-emr/tasy/pull/333333_\
-  1774: _https://github.com/philips-emr/tasy/pull/333333_
+  Dev: https://github.com/philips-emr/tasy/pull/333333\
+  1776: https://github.com/philips-emr/tasy/pull/333333\
+  1775: https://github.com/philips-emr/tasy/pull/333333\
+  1774: https://github.com/philips-emr/tasy/pull/333333
 
 **Other changes**\
 Update DIC_OBJETO 333333\
 Insert DIC_OBJETO_PARAM 333333
+
