@@ -82,22 +82,22 @@ After: \\\whebs05.whebdc.com.br\ordem_servico\OS_depois.exe
 
 **Commits**\
 _Front-end_\
-  Dev: https://github.com/philips-emr/tasy/pull/333333\
-  1776: https://github.com/philips-emr/tasy/pull/333333\
-  1775: https://github.com/philips-emr/tasy/pull/333333\
-  1774: https://github.com/philips-emr/tasy/pull/333333
+Dev: https://github.com/philips-emr/tasy/pull/333333 \
+1776: https://github.com/philips-emr/tasy/pull/333333 \
+1775: https://github.com/philips-emr/tasy/pull/333333 \
+1774: https://github.com/philips-emr/tasy/pull/333333
 
-_Back-end\
-  Dev: https://github.com/philips-emr/tasy/pull/333333\
-  1776: https://github.com/philips-emr/tasy/pull/333333\
-  1775: https://github.com/philips-emr/tasy/pull/333333\
-  1774: https://github.com/philips-emr/tasy/pull/333333
+_Back-end_\
+Dev: https://github.com/philips-emr/tasy/pull/333333 \
+1776: https://github.com/philips-emr/tasy/pull/333333 \
+1775: https://github.com/philips-emr/tasy/pull/333333 \
+1774: https://github.com/philips-emr/tasy/pull/333333
 
 _PL-SQL Objects_\
-  Dev: https://github.com/philips-emr/tasy/pull/333333\
-  1776: https://github.com/philips-emr/tasy/pull/333333\
-  1775: https://github.com/philips-emr/tasy/pull/333333\
-  1774: https://github.com/philips-emr/tasy/pull/333333
+Dev: https://github.com/philips-emr/tasy/pull/333333 \
+1776: https://github.com/philips-emr/tasy/pull/333333 \
+1775: https://github.com/philips-emr/tasy/pull/333333 \
+1774: https://github.com/philips-emr/tasy/pull/333333
 
 **Other changes**\
 Update DIC_OBJETO 333333\
